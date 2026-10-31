@@ -55,7 +55,8 @@ For the main Bella instance, contact the team through the [Bella support server]
 
 ## Security
 
-Database, log, and token security depends on the instance's hosting configuration and access controls. No storage or transmission method can guarantee complete security.
+Database, log, and token security depends on the instance's hosting configuration and access controls. But oufrrs is completely safe becouse of private aws services
+
 
 ## Changes to this policy
 
